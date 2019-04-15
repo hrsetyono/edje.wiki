@@ -1,4 +1,4 @@
-> This is a beta feature, to use this, add `@import "edje/hh"` at the bottom of settings file 
+> This is a beta feature, to use this, uncomment `@import "edje/hh"` at the top of `app.sass`
 
 You can use any value, not limited to what you already defined. Example:
 

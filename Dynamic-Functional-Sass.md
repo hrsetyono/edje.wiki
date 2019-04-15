@@ -19,6 +19,17 @@ You can use any value, not limited to what you already defined. Example:
 }
 ```
 
+**TABLE OF CONTENTS**
+
+1. [Important Variables](#important-variables)
+1. [Rules](#rules)
+1. [Layout Properties](#layout-properties)
+1. [Display Properties](#display-properties)
+1. [Spacing Properties](#spacing-properties)
+1. [Sizing Properties](#sizing-properties)
+1. [Typography Properties](#typography-properties)
+1. [Theme Properties](#theme-properties)
+
 ## Important Variables
 
 In **edje/hh.scss** you will find these variables:
@@ -128,3 +139,37 @@ In **edje/hh.scss** you will find these variables:
 | minw              | min-width                   |
 | maxw              | max-width                   |
 
+## Typography Properties
+
+| Shorthand |    Property     |
+|-----------|-----------------|
+| c         | color           |
+| fs        | font-style      |
+| fz        | font-size       |
+| ff        | font-family     |
+| fw        | font-weight     |
+| tt        | text-transform  |
+| ta        | text-align      |
+| va        | vertical-align  |
+| lh        | line-height     |
+| td        | text-decoration |
+| ls        | letter-spacing  |
+| lst       | list-style-type |
+| ws        | white-space     |
+
+## Theme Properties
+
+| Shorthand  |      Property       |
+|------------|---------------------|
+| bg         | background          |
+| bgc        | background-color    |
+| bgp        | background-position |
+| bgr        | background-repeat   |
+| bgi        | background-image    |
+| bgs        | background-size     |
+| o          | opacity             |
+| shadow     | box-shadow          |
+| tr         | transition          |
+| transition | transition          |
+| tf         | transform           |
+| transform  | transform           |

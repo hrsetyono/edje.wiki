@@ -23,12 +23,14 @@ You can use any value, not limited to what you already defined. Example:
 
 1. [Important Variables](#important-variables)
 1. [Rules](#rules)
-1. [Layout Properties](#layout-properties)
-1. [Display Properties](#display-properties)
-1. [Spacing Properties](#spacing-properties)
-1. [Sizing Properties](#sizing-properties)
-1. [Typography Properties](#typography-properties)
-1. [Theme Properties](#theme-properties)
+1. Shorthand Properties
+    1. [Layout](#layout-properties)
+    1. [Display](#display-properties)
+    1. [Spacing](#spacing-properties)
+    1. [Sizing](#sizing-properties)
+    1. [Typography](#typography-properties)
+    1. [Theme](#theme-properties)
+1. [Shorthand Values](#shorthand-values)
 
 ## Important Variables
 
@@ -173,3 +175,33 @@ In **edje/hh.scss** you will find these variables:
 | transition | transition          |
 | tf         | transform           |
 | transform  | transform           |
+
+-----
+
+## Shorthand Values
+
+
+|  Prop   |   Shorthand   |                        Value                        |
+|---------|---------------|-----------------------------------------------------|
+| jc / ai | start         | flex-start                                          |
+| pos     | absolute-fill | position absolute; top 0; right 0; bottom 0; left 0 |
+| jc / ai | end           | flex-end                                            |
+| jc / ai | around        | space-around                                        |
+| jc / ai | between       | space-between                                       |
+| brad    | circle        | 50%                                                 |
+| brad    | pill          | 9999px                                              |
+| td      | strike        | line-through                                        |
+| td      | u             | underline                                           |
+| bgr     | no            | no-repeat                                           |
+| bgr     | x             | repeat-x                                            |
+| bgr     | y             | repeat-y                                            |
+| bgp     | ct            | center top                                          |
+| bgp     | cc            | center center                                       |
+| bgp     | cb            | center bottom                                       |
+| bgp     | lt            | left top                                            |
+| bgp     | lc            | left center                                         |
+| bgp     | lb            | left bottom                                         |
+| bgp     | rt            | right top                                           |
+| bgp     | rc            | right center                                        |
+| bgp     | rb            | right bottom                                        |
+

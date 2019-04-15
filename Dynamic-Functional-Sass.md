@@ -47,3 +47,84 @@ In **edje/hh.scss** you will find these variables:
 | **CSS Variable**                                       |               |                                         |
 | Double dash becomes CSS Variable                       | `bgc--main`   | `background-color: var(--main)`         |
 | If followed by underscore, it becomes `rgba()` opacity | `c--black_75` | `color: rgba( var(--black-rgb), 0.75 )` |
+
+## Layout Properties
+
+|     Shorthand     |          Property           |
+|-------------------|-----------------------------|
+| pos               | position                    |
+| top               | top                         |
+| right             | right                       |
+| bottom            | bottom                      |
+| left              | left                        |
+| float             | float                       |
+| clear             | clear                       |
+| z                 | z-index                     |
+
+## Display Properties
+
+|     Shorthand     |          Property           |
+|-------------------|-----------------------------|
+| d                 | display                     |
+| v                 | visibility                  |
+| ov                | overflow                    |
+| ovx               | overflow-x                  |
+| ovy               | overflow-y                  |
+| cursor            | cursor                      |
+| pe                | pointer-events              |
+| us                | user-select                 |
+| app               | appearance                  |
+| bf                | backface-visibility         |
+| **FLEX PARENT**   |                             |
+| fld               | flex-direction              |
+| flw               | flex-wrap                   |
+| flf               | flex-flow                   |
+| ai                | align-items                 |
+| ac                | align-content               |
+| jc                | justify-content             |
+| **FLEX CHILDREN** |                             |
+| fl                | flex                        |
+| flg               | flex-grow                   |
+| fls               | flex-shrink                 |
+| flb               | flex-basis                  |
+| as                | align-self                  |
+| js                | justify-self                |
+| order             | order                       |
+
+## Spacing Properties
+
+|     Shorthand     |          Property           |
+|-------------------|-----------------------------|
+| b                 | border                      |
+| bw                | border-width                |
+| bc                | border-color                |
+| bs                | border-style                |
+| brad              | border-radius               |
+| **MARGIN** | |
+| m                 | margin                      |
+| mt                | margin-top                  |
+| mr                | margin-right                |
+| mb                | margin-bottom               |
+| ml                | margin-left                 |
+| mv                | margin-top; margin-bottom   |
+| mh                | margin-right; margin-left   |
+| **PADDING** | |
+| p                 | padding                     |
+| pt                | padding-top                 |
+| pr                | padding-right               |
+| pb                | padding-bottom              |
+| pl                | padding-left                |
+| pv                | padding-top; padding-bottom |
+| ph                | padding-right; padding-left |
+
+## Sizing Properties
+
+|     Shorthand     |          Property           |
+|-------------------|-----------------------------|
+| h                 | height                      |
+| minh              | min-height                  |
+| maxh              | max-height                  |
+| w                 | width                       |
+| minw              | min-width                   |
+| maxw              | max-width                   |
+

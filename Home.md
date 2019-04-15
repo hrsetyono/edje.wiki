@@ -1,0 +1,1 @@
+You can find the full documentation at https://hrsetyono.github.io/edje/

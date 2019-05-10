@@ -1,12 +1,33 @@
-Available properties are:
+## Available Properties
 
-- background-color (`bg`)
-- border-color (`bc`)
-- color (`c`)
+| Shorthand |     Property     |
+|-----------|------------------|
+| c         | color            |
+| bg        | background-color |
+| bc        | border-color     |
 
-Available values are listed in `$h-colors` and each will be outputted as 2 CSS Variables, one for storing Hex and the other one for RGB value.
+## Available Values
 
-Examples:
+You need to define the available colors in `$h-colors` inside `_settings.scss`. By default it has some basic colors.
 
-- `bg-black` becomes `background-color: var(--black);`
-- You can add opacity at the end. `bg-black_10` becomes `background-color: rgba(var(--blackRGB), .10)`
+Each item of that list will be outputted into 2 CSS Variables. One for storing Hex color and the other for RGB color.
+
+For example, we have this item in the list `white: #ffffff`. Edje will output:
+
+```sass
+:root {
+  --white: #ffffff;
+  --whiteRGB: 255, 255, 255
+
+  ... // the other colors
+}
+```
+
+## Rules
+
+|                            Rule                             |  Example   |                   Result                   |
+|-------------------------------------------------------------|------------|--------------------------------------------|
+| Use the name from `$h-colors`                               | `bg-white`   | `background-color: var(--white)`             |
+| You can add opacity value (1-99) with underscore            | `bg-main_10` | `background-color:rgba(var(--mainRGB),0.10)` |
+| If the name isn't found in `$h-colors`, it will print as is | `c-inherit`  | `color: inherit`                             |
+

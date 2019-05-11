@@ -8,7 +8,7 @@
 - [Other Features](#other-features)
     1. [Grid System](#grid-system)
     1. [Media Query](#media-query)
-- [What is the Difference with Functional CSS](what-is-the-difference-with-functional-css)
+- [What is the Difference with Functional CSS](#what-is-the-difference-with-functional-css)
 - [How to Compile Sass](#how-to-compile-sass)
 - [Credit](#credit)
 
